@@ -1,5 +1,6 @@
 # VGX Motion Studio
-AI-assisted video studio. Next.js interface foundation, designed for Remotion-based frame compositions and cloud rendering.
+
+Alpha editor with editable scenes, image backgrounds, timeline, and browser-based WebM capture via Canvas/MediaRecorder. Export is experimental; no AI generation, audio, MP4 transcoding, or cloud render pipeline yet.
 
 ## Run
-`npm install` then `npm run dev`.
+Install dependencies and run `npm run dev`.
