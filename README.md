@@ -1,6 +1,1 @@
-# VGX Motion Studio
-
-Alpha editor with editable scenes, image backgrounds, timeline, and browser-based WebM capture via Canvas/MediaRecorder. Export is experimental; no AI generation, audio, MP4 transcoding, or cloud render pipeline yet.
-
-## Run
-Install dependencies and run `npm run dev`.
+# VGX Motion Studio\n\nAlpha: scene editor, experimental browser WebM rendering and AI-assisted scene editing API.\n\n## AI setup\nSet `OPENAI_API_KEY` in your hosting environment (never expose it in client-side code). Optional `OPENAI_MODEL` defaults to `gpt-4o-mini`. The `/api/scene-edit` route uses the OpenAI-compatible chat completions endpoint and JSON output.\n\n## Run\nInstall dependencies and `npm run dev`.\n\nBrowser rendering is experimental WebM only; audio, cloud rendering, MP4 transcoding, frame-level controls, and validation remain pending.\n
